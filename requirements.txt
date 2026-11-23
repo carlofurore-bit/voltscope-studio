@@ -1,0 +1,9 @@
+nidaqmx
+numpy
+scipy
+matplotlib
+pandas
+pyyaml
+rich
+tqdm
+pillow
